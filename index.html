@@ -2,45 +2,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oh My Dear God | Coming Soon</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
 
-    body {
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex-direction: column;
-      background: #173F65;
-      font-family: Arial, Helvetica, sans-serif;
-      text-align: center;
-    }
+    <title>Coming Soon</title>
+    <meta name="description" content="Something meaningful is on its way. Stay connected.">
 
-    h1 {
-      color: #ffffff;
-      font-size: clamp(2rem, 7vw, 4.5rem);
-      letter-spacing: 3px;
-      font-weight: 700;
-    }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    h2 {
-      margin-top: 22px;
-      color: #E8B84A;
-      font-size: clamp(1.3rem, 4vw, 2rem);
-      letter-spacing: 6px;
-      font-weight: 500;
-    }
-  </style>
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    rgba(39, 53, 76, 0.45) 0%,
+                    rgba(16, 24, 39, 0) 65%
+                ),
+                #101827;
+            color: #F7EEDC;
+            font-family: Georgia, 'Times New Roman', serif;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+
+            padding: 24px;
+            overflow: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .top-label {
+            display: inline-block;
+            padding: 12px 22px;
+            border: 1px solid rgba(233, 201, 138, 0.5);
+            border-radius: 50px;
+            background: rgba(37, 48, 68, 0.7);
+
+            color: #E9C98A;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            line-height: 1.5;
+            margin-bottom: 42px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 8vw, 82px);
+            font-weight: 400;
+            letter-spacing: 5px;
+            color: #F7EEDC;
+
+            text-shadow:
+                0 0 25px rgba(233, 201, 138, 0.18),
+                0 0 65px rgba(233, 201, 138, 0.08);
+        }
+
+        .gold-line {
+            width: 65px;
+            height: 2px;
+            background: #E9C98A;
+            border-radius: 10px;
+            margin: 35px auto 0;
+            box-shadow: 0 0 15px rgba(233, 201, 138, 0.5);
+        }
+
+        footer {
+            position: absolute;
+            bottom: 55px;
+            left: 0;
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        .footer-message {
+            color: #E9C98A;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+
+        .footer-subtext {
+            color: #8F9BAD;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px;
+            }
+
+            .top-label {
+                font-size: 9px;
+                letter-spacing: 1.5px;
+                padding: 11px 16px;
+                margin-bottom: 35px;
+            }
+
+            h1 {
+                letter-spacing: 3px;
+            }
+
+            footer {
+                bottom: 35px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <h1>OH MY DEAR GOD</h1>
-  <h2>COMING SOON</h2>
+
+    <main class="container">
+
+        <div class="top-label">
+            SOMETHING MEANINGFUL IS ON ITS WAY
+        </div>
+
+        <h1>COMING SOON</h1>
+
+        <div class="gold-line"></div>
+
+    </main>
+
+    <footer>
+        <p class="footer-message">
+            A new beginning awaits.
+        </p>
+
+        <p class="footer-subtext">
+            Stay connected.
+        </p>
+    </footer>
+
 </body>
 </html>
